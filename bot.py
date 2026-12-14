@@ -21,7 +21,7 @@ llave = HTTPBasicAuth(os.environ["JIRA_EMAIL"], os.environ["JIRA_TOKEN"])
 ENCABEZADOS = {"Accept": "application/json"}
 
 EMPEZAR_POR_DIA = 3
-TERMINAR_POR_DIA = 2
+TERMINAR_POR_DIA = 5
 PROB_ATASCO_PROVEEDOR = 0.7
 
 
