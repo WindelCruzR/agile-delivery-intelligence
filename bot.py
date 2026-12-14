@@ -64,13 +64,18 @@ def mover(jql, destino, cantidad):
 
 def dia_de_trabajo():
     print("☀️ Empieza el día en NovaMart")
-    print("Empezando trabajo nuevo:")
-    mover("project = NOVA AND sprint in openSprints() AND statusCategory = 'To Do'",
-          "indeterminate", EMPEZAR_POR_DIA)
     print("Terminando trabajo:")
     mover("project = NOVA AND sprint in openSprints() AND statusCategory = 'In Progress'",
           "done", TERMINAR_POR_DIA)
+    print("Empezando trabajo nuevo:")
+    mover("project = NOVA AND sprint in openSprints() AND statusCategory = 'To Do'",
+          "indeterminate", EMPEZAR_POR_DIA)
     print("🌙 Fin del día")
+
+
+if __name__ == "__main__":
+    dia_de_trabajo()
+
 
 
 if __name__ == "__main__":
